@@ -1,0 +1,13 @@
+2. Campus Canteen Order & Sales Analyzer
+● Frontend (HTML/Bootstrap): A responsive Landing Page showcasing the canteen's
+Hero banner, "Today's Specials" Bootstrap cards, and customer highlights, linked to a
+Full Menu and Feedback Form page.
+● MySQL Database: Tables for Menu_Items, Customers, and Orders with SUM() and
+ORDER BY queries to rank top-selling dishes.
+● Python + MySQL: Python billing system connected to MySQL that saves every
+customer order into the Orders table and displays itemized receipts.
+● AI Component: Using Matplotlib to generate a bar chart comparing total units sold per
+menu item.
+
+● MS Office & Git: Complete MS Word Project Report and all project files pushed to a
+GitHub repository with proper commit history.
