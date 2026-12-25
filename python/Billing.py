@@ -1,6 +1,5 @@
 
 import mysql.connector as sql
-from getpass import getpass
 
 db = sql.connect(
     host="localhost",
