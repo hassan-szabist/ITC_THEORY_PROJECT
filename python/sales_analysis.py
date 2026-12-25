@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 db = sql.connect(
     host="localhost",
     user="root",
-    password="hasu10@0107^!pg",
+    password="Sabeen@786",
     database="campus_canteen"
 )
 
