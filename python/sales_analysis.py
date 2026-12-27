@@ -1,6 +1,6 @@
 import mysql.connector as sql
 import matplotlib.pyplot as plt
-
+# SQL connection
 db = sql.connect(
     host="localhost",
     user="root",
@@ -10,6 +10,7 @@ db = sql.connect(
 
 cursor = db.cursor()
 
+# Query to fetch the total quantity sold for each food item
 cursor.execute("""
     SELECT Menu_Items.item_name, SUM(Orders.quantity)
     FROM Orders

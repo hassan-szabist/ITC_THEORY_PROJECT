@@ -1,6 +1,6 @@
-
 import mysql.connector as sql
 
+# SQL connection to the database
 db = sql.connect(
     host="localhost",
     user="root",
@@ -15,6 +15,7 @@ items = cursor.fetchall()
 
 print("\n===== CAMPUS CANTEEN MENU =====")
 
+# Display available menu items
 for item in items:
     print(item[0], item[1], "- Rs.", item[3])
 
@@ -76,6 +77,7 @@ if cart:
     grand_total = 0
     order_ids = []
 
+# Insert order details into the Orders table
     for item in cart:
         cursor.execute(
             "INSERT INTO Orders (customer_id, item_id, quantity, total_price) VALUES (%s, %s, %s, %s)",
@@ -86,7 +88,8 @@ if cart:
         grand_total += item["total"]
 
     db.commit()
-
+    
+# Display the bill
     print("\n================================")
     print("       CAMPUS CANTEEN")
     print("================================")
