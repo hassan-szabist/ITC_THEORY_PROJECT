@@ -37,9 +37,6 @@ Campus-Canteen/
 │   ├── menu.html
 │   └── feedback.html
 │
-├── database/
-│   └── Campus canteen.sql
-│
 ├── python/
 │   ├── Billing.py
 │   └── sales_analysis.py
