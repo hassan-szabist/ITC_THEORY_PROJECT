@@ -41,6 +41,8 @@ Campus-Canteen/
 │   ├── Billing.py
 │   └── sales_analysis.py
 │
+├── ITC_PROJECT_Report.pdf
+│
 └── README.md
 ```
 
